@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="SilverAges — Comunidad de cuidados y bienestar para adultos mayores en Chile. Marketplace especializado con validación académica, tecnología y respaldo institucional." />
+<meta name="keywords" content="SilverAges, adulto mayor, Chile, cuidados, marketplace, telemedicina, ProInnóvate, InnovaSuyu" />
+<meta property="og:title" content="SilverAges — Cuidados y bienestar para adultos mayores en Chile" />
+<meta property="og:description" content="La red de tranquilidad familiar impulsada por tecnología y validación académica." />
+<meta property="og:type" content="website" />
+<title>SilverAges — Comunidad de cuidados y bienestar en Chile</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --navy:        #0a2540;
+    --navy-deep:   #051936;
+    --navy-soft:   #1a3a5c;
+    --gold:        #d4a437;
+    --gold-bright: #ffd24a;
+    --paper:       #fafbfc;
+    --paper-warm:  #f5f7fa;
+    --ink:         #0d1b2a;
+    --muted:       #5a6b7d;
+    --line:        #d8dee5;
+    --good:        #1b7f4a;
+    --good-soft:   #e8f4ea;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    color: var(--ink);
+    background: var(--paper);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .serif { font-family: 'Playfair Display', Georgia, serif; }
+
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- Nav ---------- */
+  nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 24px;
+    max-width: 1200px; margin: 0 auto;
+  }
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900; font-size: 1.5rem;
+    color: var(--navy);
+    letter-spacing: -0.5px;
+  }
+  .logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 28px; }
+  .nav-links a {
+    color: var(--navy); text-decoration: none;
+    font-size: 0.92rem; font-weight: 500;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--gold); }
+  .btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background: var(--navy); color: #fff;
+    text-decoration: none; border-radius: 6px;
+    font-weight: 600; font-size: 0.95rem;
+    border: 2px solid var(--navy);
+    transition: all .2s;
+  }
+  .btn:hover { background: var(--navy-deep); transform: translateY(-1px); }
+  .btn.gold { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); }
+  .btn.gold:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
+  .btn.outline { background: transparent; color: var(--navy); }
+  .btn.outline:hover { background: var(--navy); color: #fff; }
+  @media (max-width: 720px) { .nav-links { display: none; } }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    background: linear-gradient(135deg, #f4f8fc 0%, #fff8e7 100%);
+    padding: 100px 0 120px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: ''; position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 20% 20%, rgba(212,164,55,0.06) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 80%, rgba(10,37,64,0.05) 0%, transparent 50%);
+  }
+  .hero-content { position: relative; }
+  .hero h1 {
+    font-size: clamp(3rem, 8vw, 5.5rem);
+    font-weight: 900;
+    color: var(--navy);
+    letter-spacing: -2px;
+    margin-bottom: 16px;
+    line-height: 1.05;
+  }
+  .hero .tag {
+    color: var(--navy-soft); font-weight: 600;
+    font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+    letter-spacing: 1px; text-transform: uppercase;
+    margin-bottom: 32px;
+  }
+  .hero p.lead {
+    font-size: clamp(1.05rem, 2vw, 1.25rem);
+    color: var(--muted);
+    max-width: 720px; margin: 0 auto 40px;
+    font-style: italic;
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+  }
+  .hero-cta { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+  /* ---------- Sections ---------- */
+  section { padding: 96px 0; }
+  section.alt { background: var(--paper-warm); }
+  section.dark {
+    background: var(--navy);
+    color: #fff;
+  }
+  .section-tag {
+    display: inline-block;
+    padding-left: 14px;
+    border-left: 4px solid var(--gold);
+    font-size: 0.85rem; font-weight: 600;
+    color: var(--gold); letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  section.dark .section-tag { color: var(--gold-bright); }
+  h2 {
+    font-size: clamp(2rem, 5vw, 3rem);
+    color: var(--navy);
+    font-weight: 700;
+    margin-bottom: 24px;
+    line-height: 1.15;
+    letter-spacing: -1px;
+  }
+  section.dark h2 { color: #fff; }
+
+  /* ---------- Crisis section ---------- */
+  .crisis-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  @media (max-width: 800px) { .crisis-grid { grid-template-columns: 1fr; gap: 40px; } }
+  .crisis-list { list-style: none; margin-top: 24px; }
+  .crisis-list li {
+    display: flex; gap: 16px; align-items: flex-start;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .crisis-list li:last-child { border-bottom: none; }
+  .crisis-icon {
+    flex-shrink: 0; width: 36px; height: 36px;
+    background: var(--paper-warm); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--navy); font-size: 1.1rem;
+  }
+  .crisis-list strong { color: var(--navy); display: block; margin-bottom: 2px; }
+  .crisis-list span { color: var(--muted); font-size: 0.95rem; }
+
+  .crisis-stats { text-align: center; }
+  .big-stat {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(5rem, 14vw, 9rem);
+    font-weight: 900;
+    color: var(--navy);
+    line-height: 1;
+    letter-spacing: -4px;
+  }
+  .big-stat-label {
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin-top: 8px;
+    margin-bottom: 32px;
+  }
+  .market-card {
+    background: var(--navy);
+    color: #fff;
+    padding: 32px;
+    border-radius: 12px;
+    text-align: center;
+  }
+  .market-card .market-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--gold-bright);
+    line-height: 1;
+  }
+  .market-card .market-label {
+    color: #bcd0e4; font-size: 0.95rem;
+    margin-top: 8px;
+  }
+
+  /* ---------- Quote section ---------- */
+  .quote-block {
+    text-align: center;
+    max-width: 900px; margin: 0 auto;
+  }
+  .quote-block .qmark {
+    font-family: 'Playfair Display', serif;
+    font-size: 6rem;
+    color: var(--navy);
+    line-height: 0.5;
+    margin-bottom: 16px;
+    opacity: 0.4;
+  }
+  .quote-block blockquote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(1.4rem, 3.5vw, 2.2rem);
+    color: var(--navy);
+    line-height: 1.4;
+    font-weight: 600;
+  }
+
+  /* ---------- Pillars (3 columnas) ---------- */
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 48px;
+  }
+  @media (max-width: 800px) { .pillars { grid-template-columns: 1fr; } }
+  .pillar {
+    background: #fff;
+    padding: 36px 28px;
+    border-radius: 12px;
+    border-top: 4px solid var(--navy);
+    box-shadow: 0 1px 3px rgba(10,37,64,0.06), 0 8px 24px rgba(10,37,64,0.04);
+    transition: transform .25s, box-shadow .25s;
+  }
+  .pillar:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(10,37,64,0.12); }
+  .pillar-icon {
+    width: 56px; height: 56px;
+    background: var(--paper-warm);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 20px;
+    color: var(--navy);
+  }
+  .pillar h3 {
+    font-size: 1.4rem; color: var(--navy);
+    margin-bottom: 10px;
+    font-weight: 700;
+  }
+  .pillar p { color: var(--muted); font-size: 0.98rem; }
+
+  /* ---------- Diferenciador rows ---------- */
+  .diff-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+    margin-bottom: 96px;
+  }
+  .diff-row:last-child { margin-bottom: 0; }
+  .diff-row.reverse > div:first-child { order: 2; }
+  @media (max-width: 800px) {
+    .diff-row { grid-template-columns: 1fr; gap: 32px; margin-bottom: 64px; }
+    .diff-row.reverse > div:first-child { order: 0; }
+  }
+  .diff-num {
+    display: inline-block;
+    font-family: 'Playfair Display', serif;
+    font-size: 0.95rem; font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .diff-row h3 {
+    font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+    color: var(--navy);
+    margin-bottom: 16px;
+    line-height: 1.2;
+  }
+  .diff-row p.intro {
+    color: var(--muted);
+    margin-bottom: 20px;
+    font-size: 1.05rem;
+  }
+  .diff-list { list-style: none; }
+  .diff-list li {
+    padding: 10px 0;
+    color: var(--ink);
+    position: relative;
+    padding-left: 28px;
+  }
+  .diff-list li::before {
+    content: '✓';
+    position: absolute;
+    left: 0; top: 9px;
+    color: var(--gold);
+    font-weight: 900;
+    font-size: 1.1rem;
+  }
+  .diff-list li strong { color: var(--navy); }
+  .diff-visual {
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, var(--paper-warm), #e8eef5);
+    border-radius: 16px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .diff-visual svg { width: 50%; height: auto; opacity: 0.85; }
+
+  /* ---------- Comparativa table ---------- */
+  .table-wrap {
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(10,37,64,0.08);
+    margin-top: 48px;
+  }
+  .compare-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .compare-table th, .compare-table td {
+    padding: 18px 20px;
+    text-align: left;
+    border-bottom: 1px solid var(--line);
+  }
+  .compare-table thead th {
+    background: var(--navy);
+    color: #fff;
+    font-weight: 600;
+    font-size: 0.95rem;
+  }
+  .compare-table thead th:last-child { background: var(--gold); color: var(--navy-deep); }
+  .compare-table tbody tr:last-child td { border-bottom: none; }
+  .compare-table tbody tr:nth-child(even) { background: var(--paper-warm); }
+  .compare-table .silver-col { font-weight: 700; color: var(--navy); }
+  .compare-table .x { color: #c0392b; font-weight: 700; }
+  @media (max-width: 720px) {
+    .compare-table th, .compare-table td { padding: 12px 10px; font-size: 0.85rem; }
+  }
+
+  /* ---------- Tech section ---------- */
+  .tech-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+  @media (max-width: 800px) { .tech-grid { grid-template-columns: 1fr; } }
+  .phone-mockup {
+    aspect-ratio: 9/16;
+    max-width: 280px;
+    margin: 0 auto;
+    background: linear-gradient(180deg, #1a3a5c 0%, #0a2540 100%);
+    border-radius: 32px;
+    padding: 16px;
+    box-shadow: 0 30px 60px rgba(10,37,64,0.3);
+    border: 3px solid #001428;
+  }
+  .phone-screen {
+    background: #f0f7fc;
+    border-radius: 20px;
+    height: 100%;
+    padding: 24px 18px;
+    display: flex; flex-direction: column;
+    overflow: hidden;
+  }
+  .phone-screen .app-logo {
+    text-align: center;
+    color: var(--navy);
+    font-family: 'Playfair Display', serif;
+    font-weight: 900;
+    font-size: 1.3rem;
+    margin-bottom: 18px;
+  }
+  .phone-screen .app-logo span { color: var(--gold); }
+  .phone-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    font-size: 0.78rem;
+  }
+  .phone-card .label { color: var(--muted); font-size: 0.68rem; }
+  .phone-card .val { color: var(--navy); font-weight: 700; margin-top: 2px; }
+  .phone-card .val.green { color: var(--good); }
+  .stat-row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 6px;
+  }
+  .stat-row .phone-card { margin-bottom: 0; padding: 10px; text-align: center; }
+  .stat-row .val-big { font-size: 1.1rem; font-weight: 800; color: var(--navy); }
+  .stat-row .val-big.gold { color: var(--gold); }
+
+  /* ---------- Pricing ---------- */
+  .price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 48px;
+  }
+  @media (max-width: 800px) { .price-grid { grid-template-columns: 1fr; } }
+  .price-card {
+    background: #fff;
+    padding: 32px 28px;
+    border-radius: 16px;
+    border: 1px solid var(--line);
+    transition: all .25s;
+  }
+  .price-card:hover { transform: translateY(-4px); border-color: var(--navy); box-shadow: 0 12px 32px rgba(10,37,64,0.10); }
+  .price-card.featured {
+    background: linear-gradient(180deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: #fff;
+    border-color: var(--navy);
+    transform: scale(1.03);
+  }
+  @media (max-width: 800px) { .price-card.featured { transform: none; } }
+  .price-card.featured h3 { color: #fff; }
+  .price-card.featured .price { color: var(--gold-bright); }
+  .price-card.featured ul li { color: #d8e3ee; }
+  .price-card.featured .badge {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy-deep);
+    padding: 4px 12px;
+    border-radius: 100px;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+  .price-card h3 {
+    font-size: 1.3rem;
+    color: var(--navy);
+    margin-bottom: 8px;
+  }
+  .price-card .freq {
+    font-size: 0.85rem;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+  .price-card.featured .freq { color: #bcd0e4; }
+  .price-card .price {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.4rem;
+    font-weight: 900;
+    color: var(--navy);
+    letter-spacing: -1px;
+    line-height: 1;
+    margin-bottom: 24px;
+  }
+  .price-card .price small {
+    font-size: 0.85rem; color: var(--muted);
+    font-weight: 400;
+    font-family: 'Inter', sans-serif;
+  }
+  .price-card.featured .price small { color: #bcd0e4; }
+  .price-card ul { list-style: none; margin-bottom: 28px; }
+  .price-card ul li {
+    padding: 8px 0; font-size: 0.95rem;
+    color: var(--ink);
+    position: relative; padding-left: 24px;
+  }
+  .price-card ul li::before {
+    content: '→'; position: absolute; left: 0;
+    color: var(--gold); font-weight: 700;
+  }
+
+  /* ---------- B2B section ---------- */
+  .partners {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 32px;
+  }
+  .partner-chip {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.18);
+    padding: 12px 22px;
+    border-radius: 100px;
+    color: #fff;
+    font-weight: 500;
+    font-size: 0.95rem;
+    backdrop-filter: blur(10px);
+  }
+  .partner-chip strong { color: var(--gold-bright); }
+
+  /* ---------- CTA final ---------- */
+  .cta-final {
+    background: linear-gradient(135deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: #fff;
+    text-align: center;
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-final::before {
+    content: ''; position: absolute; inset: 0;
+    background: radial-gradient(circle at 30% 30%, rgba(212,164,55,0.15) 0%, transparent 50%),
+                radial-gradient(circle at 70% 70%, rgba(212,164,55,0.08) 0%, transparent 50%);
+  }
+  .cta-final > * { position: relative; }
+  .cta-final h2 { color: #fff; max-width: 800px; margin: 0 auto 24px; }
+  .cta-final p {
+    color: #bcd0e4;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    font-size: 1.1rem;
+  }
+  .cta-final .btn { background: var(--gold); color: var(--navy-deep); border-color: var(--gold); }
+  .cta-final .btn:hover { background: var(--gold-bright); border-color: var(--gold-bright); }
+
+  /* ---------- Footer ---------- */
+  footer {
+    background: var(--navy-deep);
+    color: #bcd0e4;
+    padding: 48px 0 32px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+  }
+  .footer-inner {
+    display: flex; justify-content: space-between;
+    align-items: center; flex-wrap: wrap; gap: 20px;
+  }
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-weight: 900; font-size: 1.5rem;
+    color: #fff;
+  }
+  .footer-logo span { color: var(--gold-bright); }
+  .footer-meta { font-size: 0.85rem; color: #7d96b1; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-inner">
+    <div class="logo">Silver<span>Ages</span></div>
+    <div class="nav-links">
+      <a href="#problema">Problema</a>
+      <a href="#solucion">Solución</a>
+      <a href="#diferenciadores">Diferenciadores</a>
+      <a href="#planes">Planes</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a href="#contacto" class="btn">Conversemos</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-content container">
+    <h1>SilverAges</h1>
+    <div class="tag">Comunidad de cuidados y bienestar en Chile</div>
+    <p class="lead">"Plataforma comunitaria que no solo ofrece servicios de cuidado, salud y bienestar — sino una red de tranquilidad familiar impulsada por tecnología y validación académica."</p>
+    <div class="hero-cta">
+      <a href="#solucion" class="btn">Conoce el modelo</a>
+      <a href="#planes" class="btn outline">Ver planes</a>
+    </div>
+  </div>
+</header>
+
+<!-- CRISIS -->
+<section id="problema">
+  <div class="container">
+    <div class="section-tag">El problema</div>
+    <h2>La crisis de la salud y los cuidados en Chile</h2>
+    <div class="crisis-grid">
+      <div>
+        <p style="color: var(--muted); font-size: 1.1rem; margin-bottom: 8px;">El envejecimiento acelerado de la población senior y la falta de redes de apoyo efectivas generan un riesgo crítico:</p>
+        <ul class="crisis-list">
+          <li>
+            <div class="crisis-icon">⚠</div>
+            <div>
+              <strong>Aislamiento social</strong>
+              <span>Comparable al tabaquismo o la obesidad como factor de riesgo de salud.</span>
+            </div>
+          </li>
+          <li>
+            <div class="crisis-icon">👥</div>
+            <div>
+              <strong>Escasez de cuidadores</strong>
+              <span>Falta de prestadores profesionales certificados a nivel nacional.</span>
+            </div>
+          </li>
+          <li>
+            <div class="crisis-icon">⏱</div>
+            <div>
+              <strong>Crisis intergeneracional</strong>
+              <span>Desconexión entre jóvenes y adultos mayores, sin canales formales de vínculo.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+      <div class="crisis-stats">
+        <div class="big-stat">20%</div>
+        <div class="big-stat-label">de la población chilena tendrá más de 60 años en 2030</div>
+        <div class="market-card">
+          <div class="market-num">USD 120M</div>
+          <div class="market-label">Mercado estimado anual en Chile para 2030</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="alt">
+  <div class="container">
+    <div class="quote-block">
+      <div class="qmark">"</div>
+      <blockquote>
+        SilverAges es una red de tranquilidad familiar impulsada por tecnología y validación académica — más que un servicio, una comunidad.
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION / PILLARS -->
+<section id="solucion">
+  <div class="container">
+    <div class="section-tag">La solución</div>
+    <h2>Marketplace de cuidados y bienestar</h2>
+    <p style="color: var(--muted); font-size: 1.1rem; max-width: 720px;">Tres pilares que diferencian a SilverAges de los contactos informales y las plataformas masivas genéricas.</p>
+    <div class="pillars">
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 11h.01M11 17h.01M21 17h.01M5 11h.01M3 21h18M3 7v4a4 4 0 0 0 4 4h10a4 4 0 0 0 4-4V7"/><path d="M7 7V3h10v4"/></svg>
+        </div>
+        <h3>Acompañamiento</h3>
+        <p>Conexión genuina con "Compañeros SilverAges", estudiantes capacitados que crean vínculo real, no transacciones impersonales.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        </div>
+        <h3>Tecnología</h3>
+        <p>Monitoreo constante de signos vitales y geolocalización GPS, con notificaciones en tiempo real para la tranquilidad familiar.</p>
+      </div>
+      <div class="pillar">
+        <div class="pillar-icon">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Seguridad</h3>
+        <p>Red de oferentes validados y empresas certificadas: cada profesional pasa filtros académicos e institucionales.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIADORES -->
+<section id="diferenciadores" class="alt">
+  <div class="container">
+    <div class="section-tag">Diferenciadores</div>
+    <h2>Cuatro razones por las que SilverAges no es otra app</h2>
+    <p style="color: var(--muted); font-size: 1.1rem; max-width: 720px; margin-bottom: 80px;">Cada componente del modelo responde a una falla concreta del mercado actual de cuidados en Chile.</p>
+
+    <!-- 1 Validación Académica -->
+    <div class="diff-row">
+      <div>
+        <div class="diff-num">Diferenciador 01</div>
+        <h3>Validación académica</h3>
+        <p class="intro">A diferencia de los contactos individuales o referidos sin respaldo, SilverAges selecciona, capacita y supervisa a sus cuidadores a través de alianzas estratégicas con instituciones académicas líderes en Chile.</p>
+        <ul class="diff-list">
+          <li><strong>Institutos líderes:</strong> alianzas con Duoc UC, INACAP y Culinary.</li>
+          <li><strong>Perfil profesional:</strong> estudiantes de Salud, Gastronomía y Pedagogía.</li>
+          <li><strong>Rol social:</strong> vinculación real con el medio y práctica laboral supervisada.</li>
+        </ul>
+      </div>
+      <div class="diff-visual">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="80" r="32" fill="#0a2540"/>
+          <rect x="60" y="115" width="80" height="60" rx="8" fill="#0a2540"/>
+          <path d="M 100 50 L 130 30 L 160 50 L 130 70 Z" fill="#d4a437"/>
+          <rect x="125" y="60" width="10" height="40" fill="#d4a437"/>
+          <circle cx="80" cy="80" r="6" fill="#fff"/>
+          <circle cx="100" cy="80" r="6" fill="#fff"/>
+          <circle cx="120" cy="80" r="6" fill="#fff"/>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 2 Ecosistema -->
+    <div class="diff-row reverse">
+      <div>
+        <div class="diff-num">Diferenciador 02</div>
+        <h3>Ecosistema especializado</h3>
+        <p class="intro">Mientras las plataformas masivas ofrecen servicios genéricos, SilverAges se especializa exclusivamente en el segmento Senior — con un mix de servicios adaptado a las necesidades reales del adulto mayor.</p>
+        <ul class="diff-list">
+          <li><strong>Mix de salud:</strong> enfermería, kinesiología e inyectología profesional.</li>
+          <li><strong>Servicios hogar:</strong> podología, peluquería y cuidado de mascotas adaptado.</li>
+          <li><strong>Estimulación:</strong> apoyo cognitivo y físico para prevenir el deterioro.</li>
+        </ul>
+      </div>
+      <div class="diff-visual">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="100" cy="100" r="70" fill="#fff" stroke="#0a2540" stroke-width="2"/>
+          <circle cx="100" cy="100" r="14" fill="#0a2540"/>
+          <text x="100" y="105" text-anchor="middle" fill="#fff" font-size="14" font-weight="bold">S</text>
+          <g fill="#d4a437">
+            <circle cx="100" cy="50" r="12"/>
+            <circle cx="150" cy="100" r="12"/>
+            <circle cx="100" cy="150" r="12"/>
+            <circle cx="50" cy="100" r="12"/>
+          </g>
+          <g stroke="#0a2540" stroke-width="2" fill="none">
+            <line x1="100" y1="62" x2="100" y2="86"/>
+            <line x1="138" y1="100" x2="114" y2="100"/>
+            <line x1="100" y1="138" x2="100" y2="114"/>
+            <line x1="62" y1="100" x2="86" y2="100"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+
+    <!-- 3 Tecnología -->
+    <div class="diff-row">
+      <div>
+        <div class="diff-num">Diferenciador 03</div>
+        <h3>Tecnología en tiempo real</h3>
+        <p class="intro">App móvil para registro, citas, seguimiento e historial — con monitoreo activo que da visibilidad total a la familia. El gran atributo frente a la contratación informal.</p>
+        <ul class="diff-list">
+          <li><strong>Registro digital en vivo:</strong> notificaciones sobre toma de medicamentos y bienestar.</li>
+          <li><strong>Sensores activos:</strong> monitoreo de signos vitales y ubicación GPS.</li>
+          <li><strong>Detección proactiva:</strong> informes periódicos para identificar riesgos antes que ocurran.</li>
+        </ul>
+      </div>
+      <div class="diff-visual" style="background: linear-gradient(135deg, #e8eef5, #d8e3ee); padding: 24px;">
+        <div class="phone-mockup" style="max-width: 200px;">
+          <div class="phone-screen">
+            <div class="app-logo">Silver<span>Age</span></div>
+            <div class="phone-card">
+              <div class="label">¡Bienvenida María!</div>
+              <div class="val">Viernes, 25 de octubre</div>
+            </div>
+            <div class="phone-card" style="background: linear-gradient(135deg, #0a2540, #1a3a5c); color: #fff;">
+              <div style="font-size: 0.7rem; opacity: 0.8;">Próxima reserva</div>
+              <div style="font-weight: 700; margin-top: 4px;">Enfermera Viña</div>
+              <div style="font-size: 0.7rem; opacity: 0.9; margin-top: 2px;">10:00 AM · Domicilio</div>
+            </div>
+            <div class="stat-row" style="margin-top: 6px;">
+              <div class="phone-card">
+                <div class="label">O₂</div>
+                <div class="val-big gold">95%</div>
+              </div>
+              <div class="phone-card">
+                <div class="label">BPM</div>
+                <div class="val-big">88</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4 Respaldo Institucional -->
+    <div class="diff-row reverse">
+      <div>
+        <div class="diff-num">Diferenciador 04</div>
+        <h3>Respaldo institucional B2B2C</h3>
+        <p class="intro">SilverAges opera como aliado estratégico para grandes pagadores y empleadores, garantizando un ROI medible y un canal de distribución eficiente al usuario final.</p>
+        <ul class="diff-list">
+          <li><strong>Aseguradoras:</strong> Isapres (Banmedica, Colmena, Vida Tres) y Seguros Generales.</li>
+          <li><strong>Sector público:</strong> Fonasa (convenios con clínicas y APS).</li>
+          <li><strong>Corporativo:</strong> grandes empleadores (Minería, Retail, Banca) como beneficio para trabajadores.</li>
+        </ul>
+      </div>
+      <div class="diff-visual">
+        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+          <rect x="20" y="60" width="40" height="80" fill="#0a2540" rx="4"/>
+          <rect x="80" y="40" width="40" height="100" fill="#1a3a5c" rx="4"/>
+          <rect x="140" y="70" width="40" height="70" fill="#d4a437" rx="4"/>
+          <rect x="30" y="75" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="44" y="75" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="30" y="90" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="44" y="90" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="30" y="105" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="44" y="105" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="90" y="55" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="104" y="55" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="90" y="70" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="104" y="70" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="90" y="85" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="104" y="85" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="90" y="100" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="104" y="100" width="6" height="6" fill="#fff" opacity="0.6"/>
+          <rect x="150" y="85" width="6" height="6" fill="#fff" opacity="0.8"/>
+          <rect x="164" y="85" width="6" height="6" fill="#fff" opacity="0.8"/>
+          <rect x="150" y="100" width="6" height="6" fill="#fff" opacity="0.8"/>
+          <rect x="164" y="100" width="6" height="6" fill="#fff" opacity="0.8"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TABLA COMPARATIVA -->
+<section>
+  <div class="container">
+    <div class="section-tag">Análisis comparativo</div>
+    <h2>SilverAges frente a las alternativas del mercado</h2>
+    <p style="color: var(--muted); font-size: 1.1rem; max-width: 720px;">Lo que un referido informal o una plataforma masiva no pueden ofrecer al adulto mayor.</p>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr>
+            <th style="width: 25%;">Atributo</th>
+            <th>Referidos / contactos</th>
+            <th>Plataformas masivas</th>
+            <th>SilverAges</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Validación curricular</strong></td>
+            <td>Informal / nula</td>
+            <td>Autodeclarada</td>
+            <td class="silver-col">Académica (Duoc / Inacap)</td>
+          </tr>
+          <tr>
+            <td><strong>Seguimiento en vivo</strong></td>
+            <td>Llamada / WhatsApp</td>
+            <td><span class="x">Nulo</span></td>
+            <td class="silver-col">App + sensores GPS</td>
+          </tr>
+          <tr>
+            <td><strong>Soporte médico</strong></td>
+            <td>Variable</td>
+            <td><span class="x">Nulo</span></td>
+            <td class="silver-col">Especialistas validados</td>
+          </tr>
+          <tr>
+            <td><strong>Respaldo B2B</strong></td>
+            <td><span class="x">No</span></td>
+            <td><span class="x">No</span></td>
+            <td class="silver-col">Isapres / Seguros / Empresas</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- TECH MONITOREO -->
+<section class="alt">
+  <div class="container">
+    <div class="tech-grid">
+      <div>
+        <div class="section-tag">Tecnología en acción</div>
+        <h2>Visibilidad total para la familia, en tiempo real</h2>
+        <p style="color: var(--muted); font-size: 1.05rem; margin-bottom: 20px;">El gran atributo frente a la contratación informal: la familia ve lo que pasa con su ser querido en cada momento.</p>
+        <ul class="diff-list">
+          <li><strong>Registro digital en vivo:</strong> notificaciones sobre toma de medicamentos y bienestar.</li>
+          <li><strong>Sensores activos:</strong> monitoreo de signos vitales y ubicación GPS.</li>
+          <li><strong>Detección proactiva:</strong> informes periódicos para identificar riesgos antes de que ocurran.</li>
+          <li><strong>Historial clínico:</strong> trazabilidad completa de cada atención, validada por el profesional.</li>
+        </ul>
+      </div>
+      <div>
+        <div class="phone-mockup">
+          <div class="phone-screen">
+            <div class="app-logo">Silver<span>Age</span></div>
+            <div class="phone-card" style="text-align: center;">
+              <div class="label">Estado actual · María L.</div>
+              <div class="val green" style="margin-top: 4px; font-size: 0.95rem;">● Activa</div>
+            </div>
+            <div class="stat-row">
+              <div class="phone-card">
+                <div class="label">Saturación O₂</div>
+                <div class="val-big">95%</div>
+              </div>
+              <div class="phone-card">
+                <div class="label">Heart rate</div>
+                <div class="val-big gold">88 bpm</div>
+              </div>
+            </div>
+            <div class="stat-row" style="margin-top: 8px;">
+              <div class="phone-card">
+                <div class="label">Temp</div>
+                <div class="val-big">36.7°</div>
+              </div>
+              <div class="phone-card">
+                <div class="label">Pasos</div>
+                <div class="val-big">2,341</div>
+              </div>
+            </div>
+            <div class="phone-card" style="margin-top: 10px; background: var(--good-soft); border-left: 3px solid var(--good);">
+              <div style="font-size: 0.72rem; color: var(--good); font-weight: 700;">✓ Medicamento tomado</div>
+              <div style="font-size: 0.68rem; color: var(--muted); margin-top: 2px;">Hoy, 09:14 AM</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="planes">
+  <div class="container">
+    <div class="section-tag">Oferta y planes</div>
+    <h2>Modelo de ingresos recurrentes</h2>
+    <p style="color: var(--muted); font-size: 1.1rem; max-width: 720px;">Diseñado para escalabilidad B2B y B2C, con tres niveles de servicio adaptados a cada realidad familiar e institucional.</p>
+    <div class="price-grid">
+      <div class="price-card">
+        <h3>Por Hora</h3>
+        <div class="freq">Servicios puntuales / evento</div>
+        <div class="price">$35.000<small> – $50.000 CLP</small></div>
+        <ul>
+          <li>Acompañamiento básico</li>
+          <li>Visita única</li>
+          <li>Sin compromiso mensual</li>
+          <li>Reserva por la app</li>
+        </ul>
+        <a href="#contacto" class="btn outline" style="width: 100%; text-align: center;">Más información</a>
+      </div>
+      <div class="price-card featured">
+        <div class="badge">Más popular</div>
+        <h3>Plan Mensual</h3>
+        <div class="freq">8 horas al mes / individual</div>
+        <div class="price">$190.000<small style="color: #bcd0e4;"> CLP / mes</small></div>
+        <ul>
+          <li>Acompañamiento funcional</li>
+          <li>Enfermería y kinesiología</li>
+          <li>Monitoreo de signos vitales</li>
+          <li>App de seguimiento familiar</li>
+          <li>Soporte continuo</li>
+        </ul>
+        <a href="#contacto" class="btn gold" style="width: 100%; text-align: center;">Comenzar</a>
+      </div>
+      <div class="price-card">
+        <h3>Plan Casas de Reposo</h3>
+        <div class="freq">30 horas al mes / institucional</div>
+        <div class="price">$350.000<small> CLP / mes</small></div>
+        <ul>
+          <li>Cobertura para residencias</li>
+          <li>Profesionales certificados</li>
+          <li>Plan B2B con ROI medible</li>
+          <li>Convenios con aseguradoras</li>
+          <li>Reporte institucional mensual</li>
+        </ul>
+        <a href="#contacto" class="btn outline" style="width: 100%; text-align: center;">Solicitar propuesta</a>
+      </div>
+    </div>
+    <p style="text-align: center; color: var(--muted); margin-top: 32px; font-size: 0.9rem;"><em>Modelo de ingresos recurrentes diseñado para la escalabilidad B2B y B2C.</em></p>
+  </div>
+</section>
+
+<!-- B2B PARTNERS -->
+<section class="dark">
+  <div class="container" style="text-align: center;">
+    <div class="section-tag">Respaldo institucional</div>
+    <h2>Aliados estratégicos del ecosistema SilverAges</h2>
+    <p style="color: #bcd0e4; max-width: 720px; margin: 16px auto 0; font-size: 1.05rem;">Trabajamos con quienes pagan, deciden y certifican el servicio en Chile.</p>
+    <div class="partners">
+      <div class="partner-chip"><strong>Aseguradoras:</strong> Banmedica · Colmena · Vida Tres</div>
+      <div class="partner-chip"><strong>Sector público:</strong> Fonasa · Clínicas · APS</div>
+      <div class="partner-chip"><strong>Académicos:</strong> Duoc UC · INACAP · Culinary</div>
+      <div class="partner-chip"><strong>Corporativo:</strong> Minería · Retail · Banca</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section id="contacto" class="cta-final">
+  <div class="container">
+    <div class="section-tag" style="color: var(--gold-bright);">Hablemos</div>
+    <h2>¿Listo para construir una red de tranquilidad familiar?</h2>
+    <p>Conversemos sobre alianzas, planes corporativos, convenios con casas de reposo o cobertura para tu familia. SilverAges está abierto a aliados que crean en la dignidad del adulto mayor.</p>
+    <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap;">
+      <a href="mailto:contacto@silverages.cl" class="btn">Escríbenos</a>
+      <a href="#planes" class="btn outline" style="border-color: rgba(255,255,255,0.4); color: #fff;">Ver planes</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>
+        <div class="footer-logo">Silver<span>Ages</span></div>
+        <div class="footer-meta" style="margin-top: 6px;">Comunidad de cuidados y bienestar — Chile</div>
+      </div>
+      <div class="footer-meta">© 2026 SilverAges. Todos los derechos reservados.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
